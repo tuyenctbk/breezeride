@@ -18,8 +18,8 @@ android {
     applicationId = "com.soloprono.breezeride"
     minSdk = 24
     targetSdk = 36
-    versionCode = 5
-    versionName = "1.2.3"
+    versionCode = 6
+    versionName = "1.2.4"
 
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
   }
@@ -52,7 +52,7 @@ android {
       proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
       signingConfig = signingConfigs.getByName("release")
     }
-    debug { signingConfig = signingConfigs.getByName("debugConfig") }
+    debug { }
   }
   compileOptions {
     sourceCompatibility = JavaVersion.VERSION_11
