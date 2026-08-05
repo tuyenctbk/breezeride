@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BreezeRide</string>
+    <string name="short_description">Asistentul tău inteligent de ciclism pentru plimbări sigure și ecologice.</string>
+    <string name="full_description">BreezeRide este partenerul tău suprem de sănătate, siguranță și navetă pentru ciclism. Indiferent dacă faci naveta zilnic, te antrenezi sau te plimbi pe trasee, BreezeRide integrează telemetria avansată cu asistența tactică.\n\nCaracteristici cheie:\n- Ritm activ și HUD: Viteză în timp real, telemetrie și antrenament de ritm.\n- Detecție SOS: Monitorizare inteligentă a accidentelor cu alerte rapide.\n- Monitorizare întreținere: Alerte când de componentele precum lanțul sau anvelopele depășesc limitele.\n- Eco Tracker: Măsoară economiile de CO2 și caloriile arse.\n- Hărți offline: Descarcă rute și explorează chiar și fără semnal.\n\nPedalează mai inteligent cu BreezeRide!</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BreezeRide</string>
+    <string name="short_description">Twój inteligentny asystent rowerowy zapewniający bezpieczną i ekologiczną jazdę.</string>
+    <string name="full_description">BreezeRide to Twój najlepszy towarzysz zdrowia, bezpieczeństwa i dojazdów do pracy na rowerze. Bez względu na to, czy dojeżdżasz do pracy, trenujesz czy jeździsz rekreacyjnie, BreezeRide łączy zaawansowaną telemetrię z praktyczną pomocą.\n\nKluczowe funkcje:\n- Aktywne tempo i HUD: Prędkość w czasie rzeczywistym i coaching tempa.\n- Wykrywanie SOS: Inteligentne monitorowanie wypadków z szybkim powiadamianiem kontaktów.\n- Śledzenie konserwacji: Ostrzeżenia, gdy łańcuch lub opony przekroczą limity przebiegu.\n- Eko i emisje: Mierz oszczędność dwutlenku węgla i spalone kalorie.\n- Mapy offline: Pobieraj trasy i jedź dalej nawet bez zasięgu.\n\nJedź mądrzej i bezpieczniej z BreezeRide!</string>
+</resources>

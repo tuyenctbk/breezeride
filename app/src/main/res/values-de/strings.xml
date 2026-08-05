@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BreezeRide</string>
+    <string name="short_description">Ihr smarter Fahrrad-Assistent für sichere und umweltfreundliche Fahrten.</string>
+    <string name="full_description">BreezeRide ist Ihr ultimativer Begleiter für Gesundheit, Sicherheit und Pendeln auf dem Fahrrad. Ob tägliches Pendeln, Training oder Ausflüge, BreezeRide kombiniert fortschrittliche Telemetrie mit praktischer Unterstützung.\n\nHauptfunktionen:\n- Aktives Pacing &amp; HUD: Echtzeit-Geschwindigkeit und Trittfrequenz-Coaching.\n- SOS-Erkennung: Intelligente Sturzerkennung und schnelle Benachrichtigungen.\n- Wartungsverfolgung: Warnungen, wenn Kette, Reifen oder Öl Grenzwerte überschreiten.\n- Öko &amp; CO2-Tracker: Messen Sie CO2-Einsparungen und verbrannte Kalorien.\n- Offline-Karten: Routen herunterladen und ohne Netz weiterfahren.\n\nFahren Sie intelligenter mit BreezeRide!</string>
+</resources>

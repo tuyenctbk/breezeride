@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BreezeRide Trợ lý đạp xe</string>
+    <string name="short_description">Trợ lý xe đạp thông minh cho những chuyến đi an toàn, lành mạnh và thân thiện.</string>
+    <string name="full_description">BreezeRide là người bạn đồng hành tối ưu về sức khỏe, an toàn và đi lại của bạn khi đạp xe. Cho dù bạn đi làm hàng ngày hay tập luyện, BreezeRide tích hợp đo lường từ xa với hỗ trợ chiến thuật.\n\nCác tính năng chính:\n- Nhịp độ chủ động &amp; HUD: Tốc độ thời gian thực và hướng dẫn nhịp độ tối ưu.\n- Phát hiện khẩn cấp SOS: Giám sát té ngã thông minh và cảnh báo đến người thân.\n- Theo dõi bảo trì xe: Cảnh báo khi các bộ phận như xích, lốp vượt quá giới hạn km.\n- Theo dõi sinh thái &amp; Carbon: Đo lường mức giảm CO2 và lượng calo tiêu thụ.\n- Bản đồ ngoại tuyến: Tải xuống các tuyến đường và tiếp tục khám phá không cần mạng.\n\nĐạp xe thông minh và an toàn hơn cùng BreezeRide!</string>
+</resources>

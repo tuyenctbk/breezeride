@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BreezeRide</string>
+    <string name="short_description">Təhlükəsiz, sağlam və ekoloji velosiped gəzintiləri üçün ağıllı köməkçiniz.</string>
+    <string name="full_description">BreezeRide velosiped sürmək üçün sizin son sağlamlıq, təhlükəsizlik və gündəlik gediş-gəliş yoldaşınızdır. İstər işə gedirsiniz, istər məşq edirsinizsə, BreezeRide qabaqcıl telemetriyanı praktiki yardımla birləşdirir.\n\nƏsas Xüsusiyyətlər:\n- Aktiv Temp və HUD: Real vaxt sürəti, telemetriya və temp məşqi.\n- Təhlükəsiz SOS Aşkarlanması: Ağıllı qəza monitorinqi və təcili əlaqə xəbərdarlıqları.\n- Texniki Baxış İzlənməsi: Zəncir, təkər kimi hissələr yürüş limitini aşdıqda xəbərdarlıqlar.\n- Eko və Karbon İzləyicisi: Karbon qənaətinizi və yandırılmış kaloriləri ölçün.\n- Oflayn Xəritələr: Şəbəkə olmadıqda belə marşrutları endirin və kəşf edin.\n\nBreezeRide ilə daha ağıllı və təhlükəsiz sürün!</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BreezeRide</string>
+    <string name="short_description">Ang iyong smart bike assistant para sa ligtas at eco-friendly na biyahe.</string>
+    <string name="full_description">Ang BreezeRide ay ang iyong tunay na kasama sa kalusugan, kaligtasan, at pagko-commute gamit ang bisikleta. Nagko-commute ka man araw-araw, nagsasanay, o naglilibang, pinagsasama ng BreezeRide ang advanced telemetry at praktikal na tulong.\n\nPangunahing Tampok:\n- Active Pacing at HUD: Real-time na bilis, telemetry, at gabay sa tamang bilis.\n- Safe SOS Detection: Matalinong pagsubaybay sa aksidente at mabilis na alerto sa emergency contacts.\n- Pagsubaybay sa Maintenance: Alerto kapag ang kadena o gulong ay lumampas sa limitasyon ng milya.\n- Eco at Carbon Tracker: Sukatin ang iyong CO2 savings at nasunog na calories.\n- Offline Maps: Mag-download ng mga ruta upang magpatuloy sa pag-explore kahit walang network.\n\nSumakay nang mas matalino at ligtas kasama ang BreezeRide!</string>
+</resources>

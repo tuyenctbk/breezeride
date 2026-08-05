@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BreezeRide</string>
+    <string name="short_description">Snjallhjólaaðstoðarmaðurinn þinn fyrir öruggar, heilbrigðar og vistvænar ferðir.</string>
+    <string name="full_description">BreezeRide er fullkominn heilsu-, öryggis- og samgöngufélagi þinn fyrir hjólreiðar. Hvort sem þú ferð daglega til vinnu, æfir eða nýtur ferðarinnar, þá sameinar BreezeRide háþróaða fjarvöktun og hagnýta aðstoð.\n\nHlutverk:\n- Virkt tempó &amp; HUD: Rauntímahraði, fjarvöktun og tempóþjálfun.\n- Örugg SOS greining: Snjöll slysaeftirlit og hraðar neyðartilkynningar.\n- Viðhaldsmæling: Viðvaranir þegar keðja eða dekk fara yfir kílómetramörk.\n- Vistvænt &amp; kolefnisspor: Mældu CO2 sparnað og brenndar hitaeiningar.\n- Ótengd kort: Sæktu leiðir og haltu áfram að kanna án nets.\n\nHjólaðu snjallara og öruggara með BreezeRide!</string>
+</resources>

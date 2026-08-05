@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BreezeRide</string>
+    <string name="short_description">Viedais velo asistents drošiem, veselīgiem un videi draudzīgiem braucieniem.</string>
+    <string name="full_description">BreezeRide ir jūsu ideālais veselības, drošības un ikdienas braucienu biedrs ar velosipēdu. Neatkarīgi no tā, vai braucat uz darbu, trenējaties vai izpētāt takas, BreezeRide integrē progresīvu telemetriju ar praktisku palīdzību.\n\nGalvenās funkcijas:\n- Aktīvais temps un HUD: Reāllaika ātrums, telemetrija un tempa vadība.\n- Droša SOS noteikšana: Vieda avāriju uzraudzība ar tūlītējiem ārkārtas brīdinājumiem.\n- Tehniskās apkopes izsekošana: Brīdinājumi, kad ķēde vai riepas pārsniedz nobraukuma limitu.\n- Eko un oglekļa izsekotājs: Izmēriet CO2 ietaupījumu un sadedzinātās kalorijas.\n- Bezsaistes kartes: Lejupielādējiet maršrutus un turpiniet izpēti bez tīkla.\n\nBrauciet gudrāk ar BreezeRide!</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BreezeRide</string>
+    <string name="short_description">Il tuo assistente smart per pedalate sicure ed ecologiche.</string>
+    <string name="full_description">BreezeRide è il tuo compagno ideale di salute, sicurezza e mobilità in bicicletta. Che tu sia un pendolare, ti stia allenando o stia esplorando sentieri, BreezeRide integra telemetria e assistenza avanzata.\n\nCaratteristiche principali:\n- Ritmo active e HUD: Velocità in tempo reale, telemetria e coaching del ritmo.\n- Rilevamento SOS: Monitoraggio degli incidenti con avvisi rapidi ai contatti.\n- Monitoraggio manutenzione: Avvisi quando catena, pneumatici o olio superano le soglie.\n- Eco &amp; CO2: Misura la tua impronta ecologica e le calorie bruciate.\n- Mappe offline: Scarica i percorsi e naviga senza connessione.\n\nPedala in modo più intelligente con BreezeRide!</string>
+</resources>

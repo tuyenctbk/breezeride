@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BreezeRide</string>
+    <string name="short_description">Msaidizi wako wa baiskeli smart kwa safari salama na za kiikolojia.</string>
+    <string name="full_description">BreezeRide ni mshirika wako wa mwisho wa afya, usalama, na kusafiri kwa baiskeli. Iwe unasafiri kila siku, unafanya mazoezi, au unazuru, BreezeRide inaunganisha telemetry ya hali ya juu na usaidizi wa kiutendaji.\n\nVipengele Muhimu:\n- Kasi ya Kazi &amp; HUD: Kasi ya wakati halisi, telemetry na kufundisha kasi inayofaa.\n- Ugunduzi wa SOS: Ufuatiliaji wa ajali wenye akili na tahadhari za dharura kwa haraka.\n- Ufuatiliaji wa Matengenezo: Arifa wakati vipengele kama mnyororo au matairi vinazidi kilomita zilizowekwa.\n- Kifuatiliaji cha CO2 na Mazingira: Pima uokoaji wa kaboni na kalori zilizochomwa.\n- Ramani za Nje ya Mtandao: Pakua njia na uendelee kuchunguza hata bila mtandao.\n\nEndesha kwa akili na salama zaidi ukitumia BreezeRide!</string>
+</resources>

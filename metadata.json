@@ -1,0 +1,6 @@
+{
+  "name": "BreezeRide",
+  "description": "Supportive health & commute bike assistant with active pacing, safety SOS detection, maintenance tracking, and eco carbon savings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

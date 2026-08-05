@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BreezeRide</string>
+    <string name="short_description">Išmanusis dviračio asistentas saugioms, sveikoms ir ekologiškoms kelionėms.</string>
+    <string name="full_description">BreezeRide yra jūsų geriausias sveikatos, saugumo ir kasdienio važiavimo dviračiu kompanionas. Nesvarbu, ar važiuojate į darbą, treniruojatės ar keliaujate takais, BreezeRide sujungia pažangiausią telemetriją su praktine pagalba.\n\nPagrindinės funkcijos:\n- Aktyvus tempas ir HUD: Realaus laiko greitis, telemetrija ir tempo mokymas.\n- Saugus SOS aptikimas: Išmanus avarijų stebėjimas ir skubūs pagalbos pranešimai.\n- Techninės priežiūros sekimas: Įspėjimai, kai tokios dalys kaip grandinė ar padangos viršija kilometrus.\n- Eko ir anglies trackeris: Išmatuokite sutaupytą CO2 kiekį ir sudegintas kalorijas.\n- Offline žemėlapiai: Atsisiųskite maršrutus ir naršykite be tinklo.\n\nVažiuokite išmaniau su BreezeRide!</string>
+</resources>

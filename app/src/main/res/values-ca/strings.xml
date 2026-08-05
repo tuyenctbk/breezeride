@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BreezeRide</string>
+    <string name="short_description">El teu assistent de ciclisme intel·ligent per a viatges segurs i ecològics.</string>
+    <string name="full_description">BreezeRide és el teu company definitiu de salut, seguretat i desplaçaments en bicicleta. Tant si viatges diàriament, entrenes o explores rutes, BreezeRide integra telemetria avançada amb assistència pràctica.\n\nCaracterístiques principals:\n- Ritme actiu i HUD: Velocitat en temps real, telemetria i entrenament de ritme.\n- Detenció de SOS: Monitorització intel·ligent d\'accidents amb alertes ràpides als contactes d\'emergència.\n- Seguiment del manteniment: Alertes quan la cadena o els pneumàtics superen els límits.\n- Estalvi de CO2 i ecologia: Mesura la teva empremta verda i les calories cremades.\n- Mapes fora de línia: Descarrega rutes i segueix explorant sense cobertura.\n\nViatja amb més intel·ligència i seguretat amb BreezeRide!</string>
+</resources>

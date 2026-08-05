@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BreezeRide</string>
+    <string name="short_description">Älykäs pyöräilyavustajasi turvallisiin, terveellisiin ja ekologisiin matkoihin.</string>
+    <string name="full_description">BreezeRide on paras terveys-, turvallisuus- ja työmatkakumppanisi pyöräilyyn. Pyöräiletpä sitten päivittäin töihin, treenaat tai nautit poluista, BreezeRide yhdistää edistyneen telemetrian käytännön apuun.\n\nTärkeimmät ominaisuudet:\n- Aktiivinen vauhti &amp; HUD: Reaaliaikainen nopeus, telemetria ja vauhtivalmennus.\n- Turvallinen SOS-tunnistus: Älykäs kolariseuranta ja nopeat hätäilmoitukset.\n- Huoltoseuranta: Varoitukset, kun ketju, renkaat tai öljy ylittävät kilometrirajat.\n- Eko- ja hiiliseuranta: Mittaa CO2-säästöjä ja poltettuja kaloreita.\n- Offline-kartat: Lataa reittejä ja jatka tutkimista ilman verkkoa.\n\nAja älykkäämmin BreezeRiden avulla!</string>
+</resources>

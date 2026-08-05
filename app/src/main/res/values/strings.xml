@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BreezeRide</string>
+    <string name="short_description">Your smart bike assistant for safe, healthy, and eco-friendly rides.</string>
+    <string name="full_description">BreezeRide is your ultimate health, safety, and commute companion for bicycling. Whether you are daily commuting, training, or cruising on trails, BreezeRide integrates advanced telemetry with tactical assistance.\n\nKey Features:\n- Active Pacing &amp; HUD: Real-time speed, telemetry, cadence, and optimal pace coaching.\n- Safe SOS Contact Detection: Intelligent crash and emergency safety monitoring with rapid SOS guardian notification.\n- Comprehensive Bike Maintenance Tracking: Log ride hours and get warning alerts when components like chains, tires, or oil exceed mileage thresholds.\n- Eco &amp; Carbon Tracker: Measure your green footprint, calories burned, and carbon emission savings.\n- Offline Map Regions: Download routes and keep exploring even when network coverage is lost.\n\nRide smarter, stay safe, and save the planet with BreezeRide!</string>
+</resources>

@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Aerodynamic Cyan Chevron (Pace / Breeze Arrow) -->
+    <path
+        android:fillColor="#00F0FF"
+        android:pathData="M54,22 L85,54 L71,54 L54,37 L37,54 L23,54 Z" />
+
+    <!-- Inner Aerodynamic Emerald Chevron (Ride Arrow) -->
+    <path
+        android:fillColor="#00FF88"
+        android:pathData="M54,42 L81,70 L69,70 L54,55 L39,70 L27,70 Z" />
+
+    <!-- Dynamic Speed Rim Arc -->
+    <path
+        android:fillColor="#00F0FF"
+        android:pathData="M32,77 C32,75 76,75 76,77 C76,81 32,81 32,77 Z" />
+</vector>
+

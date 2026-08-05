@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BreezeRide</string>
+    <string name="short_description">Váš inteligentný cykloasistent pre bezpečnú, zdravú a ekologickú jazdu.</string>
+    <string name="full_description">BreezeRide je váš dokonalý spoločník pre zdravie, bezpečnosť a dochádzanie na bicykli. Či už dochádzate denne, trénujete alebo jazdíte po trasách, BreezeRide integruje pokročilou telemetriu s praktickou pomocou.\n\nKľúčové vlastnosti:\n- Aktívne tempo &amp; HUD: Rýchlosť v reálnom čase, telemetrie a koučovanie tempa.\n- Bezpečné rozpoznanie SOS: Inteligentné monitorovanie nehôd s rýchlym upozornením kontaktov.\n- Sledovanie údržby: Upozornenia, keď komponenty ako reťaz alebo pneumatiky prekročia limity.\n- Eko &amp; uhlíkový tracker: Merajte úsporu CO2 a spálené kalorie.\n- Offline mapy: Sťahujte trasy a objavujte aj bez pripojenia.\n\nJazdite smart a bezpečne s BreezeRide!</string>
+</resources>

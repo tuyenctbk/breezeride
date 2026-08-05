@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BreezeRide 自転車</string>
+    <string name="short_description">安全、健康、エコなサイクリングのためのスマート自転車アシスタント。</string>
+    <string name="full_description">BreezeRideは、サイクリングの健康、安全、通勤をサポートする究極のパートナーです。毎日の通勤、トレーニング、ツーリングのいずれにおいても、BreezeRideは高度なテレメトリと実用的なアシストを統合します。\n\n主な機能：\n- アクティブペーシング＆HUD：リアルタイムの速度、ケイデンス、最適なペースコーチング。\n- 安全SOS検出：スマートな転倒検知と緊急連絡先への即時SOS通知。\n- 自転車メンテナンス追跡：走行距離をログに記録し、チェーンやタイヤの寿命警告を表示。\n- エコ＆CO2トラッカー：二酸化炭素削減量や消費カロリーを測定。\n- オフラインマップ：ルートをダウンロードして、圏外でも安心して探索。\n\nBreezeRideで、よりスマートに、より安全に走りましょう！</string>
+</resources>

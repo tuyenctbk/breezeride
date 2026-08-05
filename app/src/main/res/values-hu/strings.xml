@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BreezeRide</string>
+    <string name="short_description">Intelligens kerékpáros asszisztens a biztonságos, egészséges és öko utazásokért.</string>
+    <string name="full_description">A BreezeRide a végső egészségügyi, biztonsági és ingázási társa a kerékpározáshoz. Akár naponta ingázik, edz, vagy túrázik, a BreezeRide fejlett telemetriát biztosít gyakorlati segítséggel.\n\nFőbb jellemzők:\n- Aktív tempó és HUD: Valós idejű sebesség, telemetria és tempó edzés.\n- Biztonságos SOS érzékelés: Intelligens balesetfigyelés és gyors vészjelzések.\n- Karbantartás követése: Figyelmeztetések, ha a lánc vagy a gumiabroncsok túllépik a futásteljesítmény-határt.\n- Öko és szén-dioxid követő: Mérje CO2 megtakarítását és az elégetett kalóriákat.\n- Offline térképek: Töltse le az útvonalakat, és fedezze fel hálózat nélkül is.\n\nTekerjen okosabban a BreezeRide segítségével!</string>
+</resources>

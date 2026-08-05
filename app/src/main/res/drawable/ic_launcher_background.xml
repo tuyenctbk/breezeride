@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Base Deep Slate Canvas -->
+    <path
+        android:fillColor="#0B132B"
+        android:pathData="M0,0h108v108h-108z" />
+
+    <!-- Subtle Radial Glow in Center -->
+    <path
+        android:fillColor="#1C2541"
+        android:pathData="M54,12 A42,42 0 1,1 53.9,12 Z" />
+
+    <!-- Outer Accent Ring for Depth -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00F0FF"
+        android:strokeWidth="1.5"
+        android:strokeAlpha="0.35"
+        android:pathData="M54,20 A34,34 0 1,1 53.9,20 Z" />
+</vector>
+

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BreezeRide</string>
+    <string name="short_description">Umsizi wakho webhayisikili ohlakaniphile wokugibela okuphephile nokungonakalisi imvelo.</string>
+    <string name="full_description">I-BreezeRide ingumngane wakho omkhulu wezempilo, ukuphepha, kanye nokuhamba ngebhayisikili. Kungakhathaliseki ukuthi uhamba nsuku zonke, uziqeqesha, noma uhamba emigwaqweni, i-BreezeRide ihlanganisa i-telemetry ethuthukisiwe nosizo oluwusizo.\n\nIzici Eziyinhloko:\n- Ukugibela Okusebenzayo &amp; HUD: Isivinini sesikhathi sangempela, i-telemetry, nokuqeqeshwa kwe-tempo.\n- Ukutholwa kwe-SOS Okuphephile: Ukuqapha ingozi okuhlakaniphile nezixwayiso eziphuthumayo ezisheshayo.\n- Ukulandelela Ukunakekelwa Kwebhayisikili: Izexwayiso lapho amaketanga noma amathayi edlula umkhawulo wamakhilomitha.\n- I-Eco &amp; Carbon Tracker: Kala ukonga kwakho kwe-CO2 nama-calories ashisiwe.\n- Amamephu Angaxhunyiwe Ku-inthanethi: Landa imizila futhi uqhubeke nokuhlola ngaphandle kwenethiwekhi.\n\nGibela ngobuchule nangokuphepha nge-BreezeRide!</string>
+</resources>

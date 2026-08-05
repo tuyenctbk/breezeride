@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BreezeRide</string>
+    <string name="short_description">Sinu nutikas ratturite abiline turvalisteks ja ökoloogilisteks sõitudeks.</string>
+    <string name="full_description">BreezeRide on sinu parim kaaslane tervise, turvalisuse ja igapäevase rattasõidu jaoks. Sõltumata sellest, kas sõidad tööle, treenid või avastad radu, BreezeRide ühendab edasijõudnud telemeetria praktilise abiga.\n\nPõhifunktsioonid:\n- Aktiivne tempo &amp; HUD: Reaalajas kiirus, telemeetria ja tempo treening.\n- Turvaline SOS tuvastamine: Nutikas kukkumise tuvastamine ja kiire SOS hädateade kontaktidele.\n- Hoolduse jälgimine: Hoiatused, kui kett, rehvid või õli ületavad läbisõidupiiri.\n- Öko- ja süsiniku tracker: Mõõda säästetud CO2 ja põletatud kaloreid.\n- Võrguühenduseta kaardid: Laadi reise alla ja sõida ilma võrguta.\n\nSõida nutikamalt BreezeRide abil!</string>
+</resources>

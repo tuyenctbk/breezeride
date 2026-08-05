@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BreezeRide</string>
+    <string name="short_description">Din smarta cykelassistent för säkra, hälsosamma och miljövänliga turer.</string>
+    <string name="full_description">BreezeRide is din ultimata hälso-, säkerhets- och pendlingskamrat för cykling. Oavsett om du pendlar dagligen, tränar eller upptäcker nya stigar, kombinerar BreezeRide avancerad telemetri med praktisk hjälp.\n\nHuvudfunktioner:\n- Aktivt tempo &amp; HUD: Realtidshastighet, telemetri och tempo-coaching.\n- Säker SOS-detektering: Intelligent kraschövervakning och snabb SOS-notis till nödkontakter.\n- Underhållsspårning: Varningar när kedja, däck eller olja överskrider milgränsen.\n- Miljö- &amp; CO2-spårning: Mät dina koldioxidbesparingar och brända kalorier.\n- Offline-kartor: Ladda ner rutter och fortsätt utforska utan täckning.\n\nCykla smartare och säkrare med BreezeRide!</string>
+</resources>

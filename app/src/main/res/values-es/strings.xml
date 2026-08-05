@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BreezeRide</string>
+    <string name="short_description">Tu asistente de ciclismo inteligente para viajes seguros y ecológicos.</string>
+    <string name="full_description">BreezeRide es tu compañero definitivo de salud, seguridad y transporte para el ciclismo. Ya sea que viajes a diario, entrenes o explores rutas, BreezeRide integra telemetría avanzada con asistencia táctica.\n\nCaracterísticas principales:\n- Ritmo activo y HUD: Velocidad en tiempo real, telemetría y entrenamiento de ritmo.\n- Detección de SOS: Monitoreo inteligente de accidentes con alertas rápidas a contactos de emergency.\n- Seguimiento de mantenimiento: Alertas cuando componentes como la cadena o neumáticos superan los límites.\n- Ahorro de CO2 y ecología: Mide tu huella ecológica y calorías quemadas.\n- Mapas sin conexión: Descarga rutas y sigue explorando sin cobertura.\n\n¡Viaja más inteligente y seguro con BreezeRide!</string>
+</resources>

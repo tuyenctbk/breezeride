@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BreezeRide</string>
+    <string name="short_description">Asisten sepeda pintar Anda untuk berkendara aman, sehat, dan ramah lingkungan.</string>
+    <string name="full_description">BreezeRide adalah mitra kesehatan, keselamatan, dan komuter sepeda utama Anda. Baik untuk komuter harian, latihan, atau menjelajah, BreezeRide mengintegrasikan telemetri canggih dengan bantuan praktis.\n\nFitur Utama:\n- Pacing Aktif &amp; HUD: Kecepatan real-time, telemetri, dan pelatihan kecepatan yang optimal.\n- Deteksi SOS Aman: Pemantauan kecelakaan cerdas dengan notifikasi cepat ke kontak darurat.\n- Pelacakan Perawatan Sepeda: Peringatan saat rantai, ban, atau oli melebihi batas kilometer.\n- Pelacak Karbon &amp; Eco: Ukur jejak hijau Anda, kalori yang terbakar, dan penghematan CO2.\n- Peta Offline: Unduh rute dan tetap menjelajah bahkan tanpa sinyal jaringan.\n\nBerkendara lebih cerdas dan aman dengan BreezeRide!</string>
+</resources>

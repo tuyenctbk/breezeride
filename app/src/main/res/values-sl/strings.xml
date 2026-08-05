@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BreezeRide</string>
+    <string name="short_description">Vaš pametni kolesarski asistent za varne, zdrave in ekološke vožnje.</string>
+    <string name="full_description">BreezeRide je vaš vrhunski spremljevalec za zdravje, varnost in vožnjo s kolesom na delo. Ne glede na to, ali se vozite vsak dan, trenirate ali raziskujete poti, BreezeRide združuje napredno telemetrijo s praktično pomočjo.\n\nKljučne funkcije:\n- Aktivno narekovanje tempa &amp; HUD: Hitrost v realnem času, telemetrija in svetovanje o tempu.\n- Varno SOS zaznavanje: Pametno spremljanje nesreč s hitrimi nujnimi obvestili.\n- Sledenje vzdrževanju: Opozorila, ko komponente, kot so veriga ali pnevmatike, presežejo kilometre.\n- Eko &amp; CO2 sledilnik: Izmerite prihranek CO2 in porabljene kalorije.\n- Zemljevidi brez povezave: Prenesite poti in raziskujte naprej brez omrežja.\n\nVozite pametneje z BreezeRide!</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BreezeRide 骑行助手</string>
+    <string name="short_description">专为安全、健康和环保骑行打造的智能自行车助手。</string>
+    <string name="full_description">BreezeRide 是您骑行健康、安全和通勤的终极伴侣。无论是日常通勤、专业训练还是林道骑行，BreezeRide 都能将先进的遥测技术与实用辅助完美结合。\n\n核心功能：\n- 实时仪表盘与配速：实时显示速度、踏频以及最佳配速指导。\n- 安全 SOS 碰撞检测：智能坠车监控与紧急联系人快速通知。\n- 自行车维护追踪：骑行里程累计，在链条、轮胎等部件超期时发送警告。\n- 环保与减碳：记录您的绿色足迹、消耗的热量和二氧化碳减排量。\n- 离线地图区域：下载路线，在没有网络信号时继续骑行。\n\n让 BreezeRide 陪您更聪明、更安全地骑行，为地球节省碳排！</string>
+</resources>
