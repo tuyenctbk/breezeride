@@ -1,4 +1,5 @@
 import com.google.gms.googleservices.GoogleServicesPlugin.MissingGoogleServicesStrategy
+import java.util.Properties
 
 plugins {
   alias(libs.plugins.android.application)
@@ -25,7 +26,7 @@ android {
 
   signingConfigs {
     create("release") {
-      val localProperties = java.util.Properties()
+      val localProperties = Properties()
       val localPropertiesFile = rootProject.file("local.properties")
       if (localPropertiesFile.exists()) {
         localProperties.load(localPropertiesFile.inputStream())
