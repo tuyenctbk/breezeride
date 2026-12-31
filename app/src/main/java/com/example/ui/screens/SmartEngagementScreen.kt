@@ -243,7 +243,7 @@ fun SmartEngagementScreen(
                         }
                         Spacer(modifier = Modifier.width(10.dp))
                         Column {
-                            Text("1. Rate 5 Stars Suggestion", style = MaterialTheme.typography.titleMedium, color = TextPrimary, fontWeight = FontWeight.Bold)
+                            Text("1. Rate This App Suggestion", style = MaterialTheme.typography.titleMedium, color = TextPrimary, fontWeight = FontWeight.Bold)
                             Text("Triggered by ride delight score (Lean angle, distance, PBs)", style = MaterialTheme.typography.bodySmall, color = TextSecondary, fontSize = 11.sp)
                         }
                     }

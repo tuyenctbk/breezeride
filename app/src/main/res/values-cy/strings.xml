@@ -15,4 +15,17 @@
     <string name="in_app_update_btn_restart">Ailgychwyn</string>
     <string name="in_app_update_btn_dismiss">Cau</string>
     <string name="in_app_update_installing">Yn gosod diweddariad…</string>
+
+    <!-- Google Play In-App Review & Native Sharing -->
+    <string name="in_app_rate_title">Graddio\'r ap hwn</string>
+    <string name="in_app_rate_desc">Gadewch adolygiad ar Google Play</string>
+    <string name="in_app_share_title">Rhannu gyda ffrind</string>
+    <string name="in_app_share_desc">Argymell yr ap hwn i ffrindiau a theulu</string>
+    <string name="in_app_share_chooser_title">Rhannu\'r ap drwy</string>
+    <string name="in_app_share_message">Edrychwch ar %1$s! Lawrlwythwch ar Google Play: %2$s</string>
+    <string name="in_app_share_result_message">%1$s\n\nRhannwyd drwy %2$s: %3$s</string>
+    <string name="in_app_share_banner_title">Rhannu gyda ffrind</string>
+    <string name="in_app_share_banner_desc">Helpwch eraill i ddarganfod yr ap hwn ar Google Play.</string>
+    <string name="in_app_share_banner_btn_share">Rhannu</string>
+    <string name="in_app_share_banner_btn_not_now">Ddim nawr</string>
 </resources>
