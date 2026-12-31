@@ -3,4 +3,16 @@
     <string name="app_name">BreezeRide</string>
     <string name="short_description">Қауіпсіз, салауатты және экологиялық велосапарларға арналған ақылды көмекшіңіз.</string>
     <string name="full_description">BreezeRide — велосипед тебуге арналған денсаулық, қауіпсіздік және күнделікті сапарлардың тамаша серігі. Күнделікті сапарлар, жаттығулар немесе серуендеу болсын, BreezeRide озық телеметрияны практикалық көмекпен біріктіреді.\n\nНегізгі мүмкіндіктері:\n- Белсенді қарқын және HUD: Нақты уақыттағы жылдамдық, телеметрия және қарқын коучингі.\n- Қауіпсіз SOS анықтау: Апаттарды зияткерлік бақылау және шұғыл байланыстарға жылдам SOS жіберу.\n- Техникалық қызмет көрсетуді қадағалау: Шынжыр немесе шиналар жүгіріс шегінен асқан кездегі ескертулер.\n- Эко және көміртегі трекері: Көміртегі үнемдеуін және жағылған калорияларды өлшеңіз.\n- Офлайн карталар: Маршруттарды жүктеп алып, желісіз де зерттеуді жалғастырыңыз.\n\nBreezeRide-пен ақылдырақ және қауіпсіз жүріңіз!</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">Жаңарту қолжетімді</string>
+    <string name="in_app_update_available_desc">Google Play-де жаңа нұсқа қолжетімді.</string>
+    <string name="in_app_update_btn_update">Қазір жаңарту</string>
+    <string name="in_app_update_downloading">Жаңарту жүктелуде…</string>
+    <string name="in_app_update_downloading_progress">Жаңарту жүктелуде (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">Жаңарту орнатуға дайын</string>
+    <string name="in_app_update_ready_desc">Жаңартуды аяқтау үшін қолданбаны қайта іске қосыңыз.</string>
+    <string name="in_app_update_btn_restart">Қайта іске қосу</string>
+    <string name="in_app_update_btn_dismiss">Жабу</string>
+    <string name="in_app_update_installing">Жаңарту орнатылуда…</string>
 </resources>

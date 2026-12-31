@@ -3,4 +3,16 @@
     <string name="app_name">BreezeRide</string>
     <string name="short_description">Asisten sepeda pintar Anda untuk berkendara aman, sehat, dan ramah lingkungan.</string>
     <string name="full_description">BreezeRide adalah mitra kesehatan, keselamatan, dan komuter sepeda utama Anda. Baik untuk komuter harian, latihan, atau menjelajah, BreezeRide mengintegrasikan telemetri canggih dengan bantuan praktis.\n\nFitur Utama:\n- Pacing Aktif &amp; HUD: Kecepatan real-time, telemetri, dan pelatihan kecepatan yang optimal.\n- Deteksi SOS Aman: Pemantauan kecelakaan cerdas dengan notifikasi cepat ke kontak darurat.\n- Pelacakan Perawatan Sepeda: Peringatan saat rantai, ban, atau oli melebihi batas kilometer.\n- Pelacak Karbon &amp; Eco: Ukur jejak hijau Anda, kalori yang terbakar, dan penghematan CO2.\n- Peta Offline: Unduh rute dan tetap menjelajah bahkan tanpa sinyal jaringan.\n\nBerkendara lebih cerdas dan aman dengan BreezeRide!</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">Pembaruan Tersedia</string>
+    <string name="in_app_update_available_desc">Versi terbaru sudah tersedia di Google Play.</string>
+    <string name="in_app_update_btn_update">Perbarui Sekarang</string>
+    <string name="in_app_update_downloading">Mengunduh pembaruan…</string>
+    <string name="in_app_update_downloading_progress">Mengunduh pembaruan (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">Pembaruan Siap Dipasang</string>
+    <string name="in_app_update_ready_desc">Mulai ulang aplikasi untuk menyelesaikan pembaruan.</string>
+    <string name="in_app_update_btn_restart">Mulai Ulang</string>
+    <string name="in_app_update_btn_dismiss">Tutup</string>
+    <string name="in_app_update_installing">Memasang pembaruan…</string>
 </resources>

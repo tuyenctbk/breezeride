@@ -3,4 +3,16 @@
     <string name="app_name">BreezeRide</string>
     <string name="short_description">Jou slim fietsassistent vir veilige, gesonde en eko-vriendelike ritte.</string>
     <string name="full_description">BreezeRide is jou uiteindelike metgesel vir gesondheid, veiligheid en daaglikse pendel per fiets. Of jy daagliks pendel, oefen of roetes verken, BreezeRide integreer gevorderde telemetrie met praktiese hulp.\n\nSleutelkenmerke:\n- Aktiewe tempo &amp; HUD: Intydse spoed, telemetrie en tempocoaching.\n- Veilige SOS-opsporing: Slim ongelukmonitering met vinnige waarskuwings aan noodgevalkontakte.\n- Onderhoudsporing: Waarskuwings wanneer ketting, bande of olie die mylbeperking oorskry.\n- Eko- &amp; Koolstofspoorder: Meet jou CO2-besparings en verbrande kalorieë.\n- Vanlyn kaarte: Laai roetes af en hou aan om te verken sonder netwerk.\n\nRy slimmer en veiliger met BreezeRide!</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">Opdatering beskikbaar</string>
+    <string name="in_app_update_available_desc">\'n Nuwer weergawe is gereed op Google Play.</string>
+    <string name="in_app_update_btn_update">Dateer nou op</string>
+    <string name="in_app_update_downloading">Laai opdatering af…</string>
+    <string name="in_app_update_downloading_progress">Laai opdatering af (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">Opdatering gereed om te installeer</string>
+    <string name="in_app_update_ready_desc">Herbegin die app om die opdatering te voltooi.</string>
+    <string name="in_app_update_btn_restart">Herbegin</string>
+    <string name="in_app_update_btn_dismiss">Maak toe</string>
+    <string name="in_app_update_installing">Installeer opdatering…</string>
 </resources>

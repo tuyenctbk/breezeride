@@ -3,4 +3,16 @@
     <string name="app_name">BreezeRide עוזר רכיבה</string>
     <string name="short_description">עוזר האופניים החอม שלך לרכיבות בטוחות, בריאות וידידותיות לסביבה.</string>
     <string name="full_description">BreezeRide هو השותף האולטימטיבי שלך לבריאות, בטיחות ונסיעות יומיות באופניים. בין אם אתה נוסע לעבודה, מתאמן או מטייל, BreezeRide משלב טלמטריה מתקדמת עם סיוע טקטי.\n\nתכונות עיקריות:\n- קצב פעיל ו-HUD: מהירות בזמן אמת ואימון קצב אופטימלי.\n- זיהוי SOS בטוח: ניטור תאונות חכם והתראות מהירות לאנשי קשר בשעת חירום.\n- מעקב תחזוקה: התראות כאשר רכיבים כמו שרשרת או צמיגים עוברים את הגבול.\n- מעקב ירוק ופחמן: מדוד את החיסכון בפחמן ואת הקלוריות שנשרפו.\n- מפות לא מקוונות: הורד מסלולים והמשך לחקור גם ללא רשת.\n\nרכב חכם ובטוח יותר עם BreezeRide!</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">עדכון זמין</string>
+    <string name="in_app_update_available_desc">גרסה חדשה יותר זמינה ב-Google Play.</string>
+    <string name="in_app_update_btn_update">עדכן כעת</string>
+    <string name="in_app_update_downloading">מוריד עדכון…</string>
+    <string name="in_app_update_downloading_progress">מוריד עדכון (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">העדכון מוכן להתקנה</string>
+    <string name="in_app_update_ready_desc">הפעל מחדש את האפליקציה כדי להשלים את העדכון.</string>
+    <string name="in_app_update_btn_restart">הפעל מחדש</string>
+    <string name="in_app_update_btn_dismiss">סגור</string>
+    <string name="in_app_update_installing">מתקין עדכון…</string>
 </resources>

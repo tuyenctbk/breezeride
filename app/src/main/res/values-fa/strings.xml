@@ -3,4 +3,16 @@
     <string name="app_name">BreezeRide دستیار دوچرخه</string>
     <string name="short_description">دستیار هوشمند دوچرخه شما برای سواری ایمن، سالم و سازگار با محیط زیست.</string>
     <string name="full_description">برنامه BreezeRide همراه نهایی شما برای سلامت، ایمنی و رفت و آمد با دوچرخه است. چه در حال رفت و آمد روزانه باشید و چه تمرین کنید، BreezeRide تله‌متری پیشرفته را با کمک‌های کاربردی ادغام می‌کند.\n\nویژگی‌های کلیدی:\n- سرعت و ضرب‌آهنگ فعال (HUD): سرعت در زمان واقعی و مربیگری سرعت بهینه.\n- تشخیص هوشمند SOS: نظارت بر تصادفات و حوادث با ارسال پیامک سریع به مخاطبان اضطراری.\n- ردیابی تعمیر و نگهداری دوچرخه: هشدار زمان تعویض زنجیر، لاستیک یا روغن پس از عبور از مسافت مشخص.\n- ردیاب کربن و محیط زیست: میزان صرفه‌جویی در دی‌اکسید کربن و کالری‌های سوزانده شده خود را اندازه‌گیری کنید.\n- نقشه‌های آفلاین: دانلود مسیرها برای ادامه سواری بدون اینترنت.\n\nبا BreezeRide هوشمندانه‌تر و ایمن‌تر سواری کنید!</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">به‌روزرسانی موجود است</string>
+    <string name="in_app_update_available_desc">نسخه جدیدتری در Google Play آماده است.</string>
+    <string name="in_app_update_btn_update">به‌روزرسانی فوری</string>
+    <string name="in_app_update_downloading">در حال دانلود به‌روزرسانی…</string>
+    <string name="in_app_update_downloading_progress">در حال دانلود به‌روزرسانی (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">به‌روزرسانی آماده نصب است</string>
+    <string name="in_app_update_ready_desc">برای تکمیل به‌روزرسانی، برنامه را راه‌اندازی مجدد کنید.</string>
+    <string name="in_app_update_btn_restart">راه‌اندازی مجدد</string>
+    <string name="in_app_update_btn_dismiss">بستن</string>
+    <string name="in_app_update_installing">در حال نصب به‌روزرسانی…</string>
 </resources>

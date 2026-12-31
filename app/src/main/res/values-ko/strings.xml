@@ -3,4 +3,16 @@
     <string name="app_name">BreezeRide 자전거</string>
     <string name="short_description">안전하고 건강하며 친환경적인 라이딩을 위한 스마트 자전거 비서.</string>
     <string name="full_description">BreezeRide는 자전거 라이딩을 위한 최고의 건강, 안전, 출퇴근 동반자입니다. 매일의 출퇴근, 운동, 여가 라이딩 모두에서 BreezeRide는 고성능 원격 측정과 완벽한 보조 기능을 제공합니다.\n\n주요 기능:\n- 액ティブ 페이싱 &amp; HUD: 실시간 속도, 텔레메트리, 케이던스 및 최적 페이스 코칭.\n- 안전 SOS 탐지: 낙차 감지 및 비상 연락처 신속 SOS 발송.\n- 자전거 정비 추적: 체인, 타이어 등의 마모도를 누적 거리 기반으로 실시간 알림.\n- 에코 &amp; 탄소 절감: 친환경 탄소 저감량 및 소모 칼로리 측정.\n- 오프라인 지도: 경로를 다운로드하여 네트워크가 연결되지 않는 곳에서도 지속 탐색.\n\nBreezeRide와 함께 더 스마트하고 안전하게 라이딩하세요!</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">업데이트 가능</string>
+    <string name="in_app_update_available_desc">Google Play에 새 버전이 준비되었습니다.</string>
+    <string name="in_app_update_btn_update">지금 업데이트</string>
+    <string name="in_app_update_downloading">업데이트 다운로드 중…</string>
+    <string name="in_app_update_downloading_progress">업데이트 다운로드 중 (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">업데이트 설치 준비 완료</string>
+    <string name="in_app_update_ready_desc">업데이트를 완료하려면 앱을 다시 시작하세요.</string>
+    <string name="in_app_update_btn_restart">다시 시작</string>
+    <string name="in_app_update_btn_dismiss">닫기</string>
+    <string name="in_app_update_installing">업데이트 설치 중…</string>
 </resources>

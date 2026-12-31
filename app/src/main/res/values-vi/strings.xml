@@ -3,4 +3,16 @@
     <string name="app_name">BreezeRide Trợ lý đạp xe</string>
     <string name="short_description">Trợ lý xe đạp thông minh cho những chuyến đi an toàn, lành mạnh và thân thiện.</string>
     <string name="full_description">BreezeRide là người bạn đồng hành tối ưu về sức khỏe, an toàn và đi lại của bạn khi đạp xe. Cho dù bạn đi làm hàng ngày hay tập luyện, BreezeRide tích hợp đo lường từ xa với hỗ trợ chiến thuật.\n\nCác tính năng chính:\n- Nhịp độ chủ động &amp; HUD: Tốc độ thời gian thực và hướng dẫn nhịp độ tối ưu.\n- Phát hiện khẩn cấp SOS: Giám sát té ngã thông minh và cảnh báo đến người thân.\n- Theo dõi bảo trì xe: Cảnh báo khi các bộ phận như xích, lốp vượt quá giới hạn km.\n- Theo dõi sinh thái &amp; Carbon: Đo lường mức giảm CO2 và lượng calo tiêu thụ.\n- Bản đồ ngoại tuyến: Tải xuống các tuyến đường và tiếp tục khám phá không cần mạng.\n\nĐạp xe thông minh và an toàn hơn cùng BreezeRide!</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">Có bản cập nhật mới</string>
+    <string name="in_app_update_available_desc">Phiên bản mới hơn đã sẵn sàng trên Google Play.</string>
+    <string name="in_app_update_btn_update">Cập nhật ngay</string>
+    <string name="in_app_update_downloading">Đang tải bản cập nhật…</string>
+    <string name="in_app_update_downloading_progress">Đang tải bản cập nhật (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">Bản cập nhật đã sẵn sàng cài đặt</string>
+    <string name="in_app_update_ready_desc">Khởi động lại ứng dụng để hoàn tất cập nhật.</string>
+    <string name="in_app_update_btn_restart">Khởi động lại</string>
+    <string name="in_app_update_btn_dismiss">Đóng</string>
+    <string name="in_app_update_installing">Đang cài đặt bản cập nhật…</string>
 </resources>

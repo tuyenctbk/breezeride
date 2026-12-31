@@ -3,4 +3,16 @@
     <string name="app_name">BreezeRide</string>
     <string name="short_description">Váš chytrý cyklistický asistent pro bezpečné, zdravé a ekologické jízdy.</string>
     <string name="full_description">BreezeRide je váš dokonalý společník pro zdraví, bezpečnost a dojíždění na kole. Ať už dojíždíte denně, trénujete nebo jezdíte po stezkách, BreezeRide integruje pokročilou telemetrii s praktickou pomocí.\n\nKlíčové vlastnosti:\n- Aktivní tempo &amp; HUD: Rychlost v reálném čase, telemetrie a koučování tempa.\n- Bezpečné rozpoznání SOS: Inteligentní monitorování nehod s rychlým upozorněním kontaktů.\n- Sledování údržby: Upozornění, když komponenty jako řetěz nebo pneumatiky překročí limity.\n- Eko &amp; uhlíkový tracker: Měřte úsporu CO2 a spálené kalorie.\n- Offline mapy: Stahujte trasy a objevujte i bez připojení.\n\nJezděte chytřeji a bezpečněji s BreezeRide!</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">Je dostupná aktualizace</string>
+    <string name="in_app_update_available_desc">Na Google Play je připravena novější verze.</string>
+    <string name="in_app_update_btn_update">Aktualizovat</string>
+    <string name="in_app_update_downloading">Stahování aktualizace…</string>
+    <string name="in_app_update_downloading_progress">Stahování aktualizace (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">Aktualizace je připravena k instalaci</string>
+    <string name="in_app_update_ready_desc">Restartujte aplikaci pro dokončení aktualizace.</string>
+    <string name="in_app_update_btn_restart">Restartovat</string>
+    <string name="in_app_update_btn_dismiss">Zavřít</string>
+    <string name="in_app_update_installing">Instalace aktualizace…</string>
 </resources>

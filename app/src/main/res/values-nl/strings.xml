@@ -3,4 +3,16 @@
     <string name="app_name">BreezeRide</string>
     <string name="short_description">Uw slimme fietsassistent voor veilige, gezonde en milieuvriendelijke ritten.</string>
     <string name="full_description">BreezeRide is uw ultieme gezondheids-, veiligheids- en pendelpartner voor fietsen. Of u nu dagelijks pendelt, traint of toert, BreezeRide integreert geavanceerde telemetrie met tactische assistentie.\n\nBelangrijkste kenmerken:\n- Actief tempo &amp; HUD: Realtime snelheid, telemetrie en tempo-coaching.\n- Veilige SOS-detectie: Slimme crashmonitoring met snelle waarschuwingen naar contacten.\n- Onderhoudstracking: Waarschuwingen wanneer ketting, banden of olie de kilometerlimiet overschrijden.\n- Eco &amp; CO2 Tracker: Meet uw CO2-besparing en verbrande calorieën.\n- Offline kaarten: Download routes en blijf verkennen, zelfs zonder netwerkdekking.\n\nRijd slimmer en veiliger met BreezeRide!</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">Update beschikbaar</string>
+    <string name="in_app_update_available_desc">Er staat een nieuwere versie klaar op Google Play.</string>
+    <string name="in_app_update_btn_update">Nu updaten</string>
+    <string name="in_app_update_downloading">Update downloaden…</string>
+    <string name="in_app_update_downloading_progress">Update downloaden (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">Update klaar om te installeren</string>
+    <string name="in_app_update_ready_desc">Start de app opnieuw om de update te voltooien.</string>
+    <string name="in_app_update_btn_restart">Herstarten</string>
+    <string name="in_app_update_btn_dismiss">Sluiten</string>
+    <string name="in_app_update_installing">Update installeren…</string>
 </resources>

@@ -3,4 +3,16 @@
     <string name="app_name">BreezeRide</string>
     <string name="short_description">Pembantu basikal pintar anda untuk tunggangan selamat dan mesra alam.</string>
     <string name="full_description">BreezeRide ialah teman kesihatan, keselamatan dan pengangkutan basikal utama anda. Sama ada anda berulang-alik setiap hari, berlatih atau beriadah, BreezeRide mengintegrasikan telemetri canggih dengan bantuan praktikal.\n\nCiri-ciri Utama:\n- Rentak Aktif &amp; HUD: Kelajuan masa nyata, telemetri dan bimbingan rentak.\n- Pengesanan SOS Selamat: Pemantauan kemalangan pintar dengan makluman kecemasan pantas.\n- Penjejakan Penyelenggaraan: Amaran apabila komponen seperti rantai atau tayar melebihi had perbatuan.\n- Penjejak Karbon &amp; Eko: Ukur pengurangan karbon CO2 dan kalori terbakar.\n- Peta Luar Talian: Muat turun laluan dan teruskan penerokaan tanpa rangkaian.\n\nTunggang dengan lebih bijak bersama BreezeRide!</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">Kemas Kini Tersedia</string>
+    <string name="in_app_update_available_desc">Versi lebih baharu telah sedia di Google Play.</string>
+    <string name="in_app_update_btn_update">Kemas Kini Sekarang</string>
+    <string name="in_app_update_downloading">Memuat turun kemas kini…</string>
+    <string name="in_app_update_downloading_progress">Memuat turun kemas kini (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">Kemas Kini Sedia Dipasang</string>
+    <string name="in_app_update_ready_desc">Mulakan semula aplikasi untuk melengkapkan kemas kini.</string>
+    <string name="in_app_update_btn_restart">Mulakan Semula</string>
+    <string name="in_app_update_btn_dismiss">Tutup</string>
+    <string name="in_app_update_installing">Memasang kemas kini…</string>
 </resources>

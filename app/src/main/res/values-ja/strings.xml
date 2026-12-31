@@ -3,4 +3,16 @@
     <string name="app_name">BreezeRide 自転車</string>
     <string name="short_description">安全、健康、エコなサイクリングのためのスマート自転車アシスタント。</string>
     <string name="full_description">BreezeRideは、サイクリングの健康、安全、通勤をサポートする究極のパートナーです。毎日の通勤、トレーニング、ツーリングのいずれにおいても、BreezeRideは高度なテレメトリと実用的なアシストを統合します。\n\n主な機能：\n- アクティブペーシング＆HUD：リアルタイムの速度、ケイデンス、最適なペースコーチング。\n- 安全SOS検出：スマートな転倒検知と緊急連絡先への即時SOS通知。\n- 自転車メンテナンス追跡：走行距離をログに記録し、チェーンやタイヤの寿命警告を表示。\n- エコ＆CO2トラッカー：二酸化炭素削減量や消費カロリーを測定。\n- オフラインマップ：ルートをダウンロードして、圏外でも安心して探索。\n\nBreezeRideで、よりスマートに、より安全に走りましょう！</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">アップデートがあります</string>
+    <string name="in_app_update_available_desc">新しいバージョンが Google Play で利用可能です。</string>
+    <string name="in_app_update_btn_update">今すぐ更新</string>
+    <string name="in_app_update_downloading">アップデートをダウンロード中…</string>
+    <string name="in_app_update_downloading_progress">アップデートをダウンロード中 (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">アップデートのインストール準備完了</string>
+    <string name="in_app_update_ready_desc">アプリを再起動して更新を完了してください。</string>
+    <string name="in_app_update_btn_restart">再起動</string>
+    <string name="in_app_update_btn_dismiss">閉じる</string>
+    <string name="in_app_update_installing">アップデートをインストール中…</string>
 </resources>

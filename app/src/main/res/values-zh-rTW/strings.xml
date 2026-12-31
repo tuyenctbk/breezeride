@@ -3,4 +3,16 @@
     <string name="app_name">BreezeRide 騎行助手</string>
     <string name="short_description">專為安全、健康和環保騎行打造的智慧自行車助手。</string>
     <string name="full_description">BreezeRide 是您騎行健康、安全和通勤的終極伴侶。無論是日常通勤、專業訓練還是林道騎行，BreezeRide 都能將先進的遙測技術與實用輔助完美結合。\n\n核心功能：\n- 實時儀表盤與配速：實時顯示速度、踏頻以及最佳配速指導。\n- 安全 SOS 碰撞檢測：智慧墜車監控與緊急聯絡人快速通知。\n- 自行車維護追蹤：騎行里程累計，在鏈條、輪胎等部件超期時發送警告。\n- 環保與減碳：記錄您的綠色足跡、消耗的热量和二氧化碳減排量。\n- 離線地圖區域：下載路線，在沒有網路訊號時繼續騎行。\n\n讓 BreezeRide 陪您更聰明、更安全地騎行，為地球節省碳排！</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">有可用更新</string>
+    <string name="in_app_update_available_desc">Google Play 已有新版本可供更新。</string>
+    <string name="in_app_update_btn_update">立即更新</string>
+    <string name="in_app_update_downloading">正在下載更新…</string>
+    <string name="in_app_update_downloading_progress">正在下載更新 (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">更新已準備好安裝</string>
+    <string name="in_app_update_ready_desc">請重新啟動應用程式以完成更新。</string>
+    <string name="in_app_update_btn_restart">重新啟動</string>
+    <string name="in_app_update_btn_dismiss">關閉</string>
+    <string name="in_app_update_installing">正在安裝更新…</string>
 </resources>

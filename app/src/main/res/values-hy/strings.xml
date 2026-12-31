@@ -3,4 +3,16 @@
     <string name="app_name">BreezeRide հեծանիվ</string>
     <string name="short_description">Ձեր խելացի հեծանվային օգնականը անվտանգ, առողջ և էկոլոգիապես մաքուր երթևեկության համար:</string>
     <string name="full_description">BreezeRide-ը հեծանվավազքի համար ձեր առողջության, անվտանգության և ամենօրյա երթևեկության լավագույն ուղեկիցն է: Անկախ նրանից, թե դուք աշխատանքի եք գնում, թե մարզվում եք, BreezeRide-ը համատեղում է առաջադեմ տելեմետրիան գործնական օգնության հետ:\n\nՀիմնական առանձնահատկությունները.\n- Ակտիվ տեմպ և HUD. իրական ժամանակում արագություն և տեմպի մարզում:\n- Անվտանգ SOS հայտնաբերում. վթարների խելացի մոնիտորինգ և արագ ահազանգեր արտակարգ իրավիճակների կոնტակտներին:\n- Սպասարկման հետևում. նախազգուշացումներ, երբ այնպիսի մասեր, ինչպիսիք են շղթան կամ անվադողերը, գերազանցում են վազքի սահմանաչափը:\n- Էկո և ածխածնի հետևում. չափեք CO2-ի խնայողությունը և այրված կալորիաները:\n- Անցանց քարտեզներ. ներբեռնեք երթուղիները և շարունակեք ուսումնասիրել առանց ցանցի:\n\nՎարեք ավելի խելացի BreezeRide-ի հետ:</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">Թարմացումը հասանելի է</string>
+    <string name="in_app_update_available_desc">Google Play-ում հասանելի է ավելի նոր տարբերակ:</string>
+    <string name="in_app_update_btn_update">Թարմացնել հիմա</string>
+    <string name="in_app_update_downloading">Թարմացման ներբեռնում…</string>
+    <string name="in_app_update_downloading_progress">Թարմացման ներբեռնում (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">Թարմացումը պատրաստ է տեղադրման</string>
+    <string name="in_app_update_ready_desc">Վերագործարկեք հավելվածը՝ թարմացումն ավարտելու համար:</string>
+    <string name="in_app_update_btn_restart">Վերագործարկել</string>
+    <string name="in_app_update_btn_dismiss">Փակել</string>
+    <string name="in_app_update_installing">Թարմացման տեղադրում…</string>
 </resources>

@@ -3,4 +3,16 @@
     <string name="app_name">BreezeRide ਬਾਈਕ ਸਹਾਇਕ</string>
     <string name="short_description">ਸੁਰੱਖਿਅਤ, ਸਿਹਤਮੰਦ ਅਤੇ ਵਾਤਾਵਰਣ-ਅਨੁਕੂਲ ਸਵਾਰੀਆਂ ਲਈ ਤੁਹਾਡਾ ਸਮਾਰਟ ਬਾਈਕ ਸਹਾਇਕ।</string>
     <string name="full_description">BreezeRide ਸਾਈਕਲ ਚਲਾਉਣ ਲਈ ਤੁਹਾਡਾ ਆਖਰੀ ਸਿਹਤ, ਸੁਰੱਖਿਆ ਅਤੇ ਰੋਜ਼ਾਨਾ ਯਾਤਰਾ ਦਾ ਸਾਥੀ ਹੈ। ਭਾਵੇਂ ਤੁਸੀਂ ਰੋਜ਼ਾਨਾ ਆਉਣ-ਜਾਣ ਕਰ ਰਹੇ ਹੋ, ਸਿਖлਾਈ ਲੈ ਰਹੇ ਹੋ ਜਾਂ ਸਵਾਰੀ ਦਾ ਆਨੰਦ ਲੈ ਰਹੇ ਹੋ, BreezeRide ਉੱਨत ਟੈਲੀਮੈਟਰੀ ਨੂੰ ਵਿਹਾਰਕ ਸਹਾਇਤਾ ਨਾਲ ਜੋੜਦਾ ਹੈ।\n\nਮੁੱਖ ਵਿਸ਼ੇशਤਾਵਾਂ:\n- ਸਰਗਰਮ ਗਤੀ ਅਤੇ HUD: ਰੀਅਲ-ਟਾਈਮ ਸਪੀਡ, ਟੈਲੀਮੈਟਰੀ ਅਤੇ ਸਰਵੋਤਮ ਸਪੀڈ ਕੋਚਿੰਗ।\n- ਸੁਰੱਖਿਅਤ SOS ਖੋਜ: ਸਮਾਰਟ ਦੁਰਘਟਨਾ ਨਿਗਰਾਨੀ ਅਤੇ ਤੁਰੰਤ ਐਮਰਜੈਂਸੀ ਚੇਤਾਵਨੀਆਂ।\n- ਬਾਈਕ ਰੱਖ-ਰਖाਅ ਟ੍ਰੈਕਿੰਗ: ਚੇਨ, ਟਾਇਰ ਆਦਿ ਦੀ ਵਰਤੋਂ ਸੀਮਾ ਚੇਤਾਵਨੀ।\n- ਈਕੋ ਅਤੇ ਕਾਰਬਨ ਟਰੈਕਰ: ਕਾਰਬਨ ਬਚਤ ਅਤੇ ਕੈਲੋਰੀਆਂ ਨੂੰ ਟਰੈਕ ਕਰੋ।\n- ਔਫਲਾਈਨ ਨਕਸ਼ੇ: ਨੈੱਟਵਰਕ ਤੋਂ ਬਿਨਾਂ ਵੀ ਸਵਾਰੀ ਜਾਰੀ ਰੱਖਣ ਲਈ ਰੂਟ ਡਾਊਨਲੋд ਕਰੋ।\n\nBreezeRide ਨਾਲ ਸਮਝਦਾਰੀ ਅਤੇ ਸੁਰੱਖਿਅਤ ਸਵਾਰੀ ਕਰੋ!</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">ਅੱਪਡੇਟ ਉਪਲਬਧ ਹੈ</string>
+    <string name="in_app_update_available_desc">Google Play \'ਤੇ ਨਵਾਂ ਸੰਸਕਰਣ ਤਿਆਰ ਹੈ।</string>
+    <string name="in_app_update_btn_update">ਹੁਣੇ ਅੱਪਡੇਟ ਕਰੋ</string>
+    <string name="in_app_update_downloading">ਅੱਪਡੇਟ ਡਾਊਨਲੋਡ ਹੋ ਰਿਹਾ ਹੈ…</string>
+    <string name="in_app_update_downloading_progress">ਅੱਪਡੇਟ ਡਾਊਨਲੋਡ ਹੋ ਰਿਹਾ ਹੈ (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">ਅੱਪਡੇਟ ਇੰਸਟਾਲ ਕਰਨ ਲਈ ਤਿਆਰ ਹੈ</string>
+    <string name="in_app_update_ready_desc">ਅੱਪਡੇਟ ਪੂਰਾ ਕਰਨ ਲਈ ਐਪ ਨੂੰ ਮੁੜ-ਚਾਲੂ ਕਰੋ।</string>
+    <string name="in_app_update_btn_restart">ਮੁੜ-ਚਾਲੂ ਕਰੋ</string>
+    <string name="in_app_update_btn_dismiss">ਬੰਦ ਕਰੋ</string>
+    <string name="in_app_update_installing">ਅੱਪਡੇਟ ਇੰਸਟਾਲ ਹੋ ਰਿਹਾ ਹੈ…</string>
 </resources>

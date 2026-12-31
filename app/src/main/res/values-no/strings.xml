@@ -3,4 +3,16 @@
     <string name="app_name">BreezeRide</string>
     <string name="short_description">Din smarte sykkelassistent for sikre, sunne og miljøvennlige turer.</string>
     <string name="full_description">BreezeRide er din ultimate helse-, sikkerhets- og pendlerpartner for sykling. Enten du pendler daglig, trener eller utforsker stier, kombinerer BreezeRide avancerad telemetri med praktisk hjelp.\n\nHovedfunksjoner:\n- Aktivt tempo &amp; HUD: Sanntidshastighet, telemetri og tempocoaching.\n- Sikker SOS-deteksjon: Intelligent krasjovervåking med raske varsler til nødkontakter.\n- Vedlikeholdssporing: Varsler når kjede, dekk eller olje overskrider kjøregrensen.\n- Miljø- &amp; CO2-sporing: Mål dine CO2-besparelser og brente kalorier.\n- Offline-kart: Last ned ruter og fortsett å utforske uten dekning.\n\nSykle smartere og sikrere med BreezeRide!</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">Oppdatering tilgjengelig</string>
+    <string name="in_app_update_available_desc">En nyere versjon er klar på Google Play.</string>
+    <string name="in_app_update_btn_update">Oppdater nå</string>
+    <string name="in_app_update_downloading">Laster ned oppdatering…</string>
+    <string name="in_app_update_downloading_progress">Laster ned oppdatering (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">Oppdatering klar til installering</string>
+    <string name="in_app_update_ready_desc">Start appen på nytt for å fullføre oppdateringen.</string>
+    <string name="in_app_update_btn_restart">Start på nytt</string>
+    <string name="in_app_update_btn_dismiss">Lukk</string>
+    <string name="in_app_update_installing">Installerer oppdatering…</string>
 </resources>

@@ -3,4 +3,16 @@
     <string name="app_name">BreezeRide</string>
     <string name="short_description">Vaš pametni biciklistički asistent za sigurne, zdrave i ekološke vožnje.</string>
     <string name="full_description">BreezeRide je vaš vrhunski suputnik za zdravlje, sigurnost i putovanje na posao biciklom. Bez obzira putujete li svakodnevno, trenirate ili uživate na stazama, BreezeRide integrira naprednu telemetriju s praktičnom pomoći.\n\nKljučne značajke:\n- Aktivno vođenje tempa &amp; HUD: Brzina u stvarnom vremenu, telemetrija i savjetovanje o tempu.\n- Sigurno SOS prepoznavanje: Pametno praćenje nesreća s brzim obavještavanjem kontakata.\n- Praćenje održavanja: Upozorenja kada komponente poput lanca ili guma premaše ograničenja kilometraže.\n- Eko i ugljični tracker: Mjerite uštede CO2 i sagorjele kalorije.\n- Izvanmrežne karte: Preuzmite rute i nastavite istraživati bez mreže.\n\nVozite pametnije uz BreezeRide!</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">Dostupno ažuriranje</string>
+    <string name="in_app_update_available_desc">Novija verzija je spremna na Google Playu.</string>
+    <string name="in_app_update_btn_update">Ažuriraj sada</string>
+    <string name="in_app_update_downloading">Preuzimanje ažuriranja…</string>
+    <string name="in_app_update_downloading_progress">Preuzimanje ažuriranja (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">Ažuriranje je spremno za instalaciju</string>
+    <string name="in_app_update_ready_desc">Ponovno pokrenite aplikaciju kako biste dovršili ažuriranje.</string>
+    <string name="in_app_update_btn_restart">Ponovno pokreni</string>
+    <string name="in_app_update_btn_dismiss">Odbaci</string>
+    <string name="in_app_update_installing">Instaliranje ažuriranja…</string>
 </resources>

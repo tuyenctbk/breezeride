@@ -3,4 +3,16 @@
     <string name="app_name">BreezeRide</string>
     <string name="short_description">Розумний велопомічник для безпечних та екологічних поїздок.</string>
     <string name="full_description">BreezeRide — ваш ідеальний супутник для здоров\'я, безпеки та поїздок на велосипеді. Будь то щоденні поїздки, тренування чи прогулянки, BreezeRide поєднує передову телеметрію з тактичною допомогою.\n\nКлючові особливості:\n- Активний темп і HUD: Швидкість у реальному часі та коучинг темпу.\n- Виявлення SOS: Інтелектуальний моніторинг аварій та сповіщення контактів.\n- Контроль обслуговування: Попередження про знос ланцюга чи шин на основі пробігу.\n- Еко-трекер: Вимірюйте заощадження викидів вуглецю та спалені калорії.\n- Офлайн-карти: Завантажуйте маршрути та катайтеся без інтернету.\n\nКатайтеся розумніше та безпечніше з BreezeRide!</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">Доступне оновлення</string>
+    <string name="in_app_update_available_desc">У Google Play доступна новіша версія.</string>
+    <string name="in_app_update_btn_update">Оновити зараз</string>
+    <string name="in_app_update_downloading">Завантаження оновлення…</string>
+    <string name="in_app_update_downloading_progress">Завантаження оновлення (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">Оновлення готове до встановлення</string>
+    <string name="in_app_update_ready_desc">Перезапустіть застосунок, щоб завершити оновлення.</string>
+    <string name="in_app_update_btn_restart">Перезапустити</string>
+    <string name="in_app_update_btn_dismiss">Закрити</string>
+    <string name="in_app_update_installing">Встановлення оновлення…</string>
 </resources>

@@ -3,4 +3,16 @@
     <string name="app_name">BreezeRide</string>
     <string name="short_description">Išmanusis dviračio asistentas saugioms, sveikoms ir ekologiškoms kelionėms.</string>
     <string name="full_description">BreezeRide yra jūsų geriausias sveikatos, saugumo ir kasdienio važiavimo dviračiu kompanionas. Nesvarbu, ar važiuojate į darbą, treniruojatės ar keliaujate takais, BreezeRide sujungia pažangiausią telemetriją su praktine pagalba.\n\nPagrindinės funkcijos:\n- Aktyvus tempas ir HUD: Realaus laiko greitis, telemetrija ir tempo mokymas.\n- Saugus SOS aptikimas: Išmanus avarijų stebėjimas ir skubūs pagalbos pranešimai.\n- Techninės priežiūros sekimas: Įspėjimai, kai tokios dalys kaip grandinė ar padangos viršija kilometrus.\n- Eko ir anglies trackeris: Išmatuokite sutaupytą CO2 kiekį ir sudegintas kalorijas.\n- Offline žemėlapiai: Atsisiųskite maršrutus ir naršykite be tinklo.\n\nVažiuokite išmaniau su BreezeRide!</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">Galimas naujinimas</string>
+    <string name="in_app_update_available_desc">„Google Play“ paruošta naujesnė versija.</string>
+    <string name="in_app_update_btn_update">Atnaujinti dabar</string>
+    <string name="in_app_update_downloading">Atsisiunčiamas naujinimas…</string>
+    <string name="in_app_update_downloading_progress">Atsisiunčiamas naujinimas (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">Naujinimas paruoštas įdiegti</string>
+    <string name="in_app_update_ready_desc">Iš naujo paleiskite programą, kad užbaigtumėte atnaujinimą.</string>
+    <string name="in_app_update_btn_restart">Paleisti iš naujo</string>
+    <string name="in_app_update_btn_dismiss">Uždaryti</string>
+    <string name="in_app_update_installing">Diegiamas naujinimas…</string>
 </resources>

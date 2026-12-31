@@ -3,4 +3,16 @@
     <string name="app_name">BreezeRide</string>
     <string name="short_description">Zure bizikleta asistentzial adimenduna ibilaldi seguru eta ekologikoetarako.</string>
     <string name="full_description">BreezeRide zure osasun, segurtasun eta bizikletaz mugitzeko lagun nagusia da. Egunero lanera joan, entrenatu edo bideak arakatu, BreezeRide-k telemetria aurreratua eta laguntza praktikoa uztartzen ditu.\n\nEzaugarri nagusiak:\n- Erritmo aktiboa eta HUD: Abiadura denbora errealean eta ritmoko entrenamendua.\n- SOS detekzio segurua: Istripuen monitorizazio adimenduna eta larrialdi kontaktoentzako abisu azkarrak.\n- Mantentze-lanen jarraipena: Alerteak kateak edo pneumatikoak kilometro-muga gainditzen dutenean.\n- Eko eta karbono neurgailua: Neurtu CO2 aurrezpena eta erretako kaloriak.\n- Lineaz kanpoko mapak: Deskargatu ibilbideak eta jarraitu arakatzen sarerik gabe.\n\nIbili adimentsuago eta seguruago BreezeRide-rekin!</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">Eguneraketa erabilgarri</string>
+    <string name="in_app_update_available_desc">Bertsio berriago bat prest dago Google Play-n.</string>
+    <string name="in_app_update_btn_update">Eguneratu orain</string>
+    <string name="in_app_update_downloading">Eguneraketa deskargatzen…</string>
+    <string name="in_app_update_downloading_progress">Eguneraketa deskargatzen (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">Eguneraketa instalatzeko prest</string>
+    <string name="in_app_update_ready_desc">Berrabiarazi aplikazioa eguneraketa osatzeko.</string>
+    <string name="in_app_update_btn_restart">Berrabiarazi</string>
+    <string name="in_app_update_btn_dismiss">Baztertu</string>
+    <string name="in_app_update_installing">Eguneraketa instalatzen…</string>
 </resources>

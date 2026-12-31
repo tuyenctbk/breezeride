@@ -3,4 +3,16 @@
     <string name="app_name">BreezeRide</string>
     <string name="short_description">Msaidizi wako wa baiskeli smart kwa safari salama na za kiikolojia.</string>
     <string name="full_description">BreezeRide ni mshirika wako wa mwisho wa afya, usalama, na kusafiri kwa baiskeli. Iwe unasafiri kila siku, unafanya mazoezi, au unazuru, BreezeRide inaunganisha telemetry ya hali ya juu na usaidizi wa kiutendaji.\n\nVipengele Muhimu:\n- Kasi ya Kazi &amp; HUD: Kasi ya wakati halisi, telemetry na kufundisha kasi inayofaa.\n- Ugunduzi wa SOS: Ufuatiliaji wa ajali wenye akili na tahadhari za dharura kwa haraka.\n- Ufuatiliaji wa Matengenezo: Arifa wakati vipengele kama mnyororo au matairi vinazidi kilomita zilizowekwa.\n- Kifuatiliaji cha CO2 na Mazingira: Pima uokoaji wa kaboni na kalori zilizochomwa.\n- Ramani za Nje ya Mtandao: Pakua njia na uendelee kuchunguza hata bila mtandao.\n\nEndesha kwa akili na salama zaidi ukitumia BreezeRide!</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">Sasisho Linapatikana</string>
+    <string name="in_app_update_available_desc">Toleo jipya lipo tayari kwenye Google Play.</string>
+    <string name="in_app_update_btn_update">Sasisha Sasa</string>
+    <string name="in_app_update_downloading">Inapakua sasisho…</string>
+    <string name="in_app_update_downloading_progress">Inapakua sasisho (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">Sasisho Tayari Kusakinishwa</string>
+    <string name="in_app_update_ready_desc">Anzisha upya programu ili kukamilisha sasisho.</string>
+    <string name="in_app_update_btn_restart">Anzisha Upya</string>
+    <string name="in_app_update_btn_dismiss">Funga</string>
+    <string name="in_app_update_installing">Inasakinisha sasisho…</string>
 </resources>

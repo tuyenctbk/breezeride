@@ -3,4 +3,16 @@
     <string name="app_name">BreezeRide</string>
     <string name="short_description">Güvenli, sağlıklı ve çevre dostu sürüşler için akıllı bisiklet asistanı.</string>
     <string name="full_description">BreezeRide, bisiklet sürmek için nihai sağlık, güvenlik ve ulaşım arkadaşınızdır. İster günlük işe gidip geliyor olun, ister antrenman yapın, BreezeRide gelişmiş telemetriyi pratik yardımla birleştirir.\n\nAna Özellikler:\n- Aktif Tempo ve HUD: Gerçek zamanlı hız, telemetri ve tempo koçluğu.\n- Güvenli SOS Algılama: Akıllı kaza izleme ve acil durum kişilerine hızlı SOS bildirimi.\n- Bisiklet Bakım Takibi: Zincir, lastik gibi parçalar kilometre limitlerini aştığında uyarılar.\n- Çevre ve Karbon Takibi: Karbon tasarrufunu ve yakılan kaloriyi ölçün.\n- Çevrimdışı Haritalar: Rotaları indirin ve ağ bağlantısı olmasa bile keşfetmeye devam edin.\n\nBreezeRide ile daha akıllı ve güvenli sürün!</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">Güncelleme Mevcut</string>
+    <string name="in_app_update_available_desc">Daha yeni bir sürüm Google Play\'de hazır.</string>
+    <string name="in_app_update_btn_update">Şimdi Güncelle</string>
+    <string name="in_app_update_downloading">Güncelleme indiriliyor…</string>
+    <string name="in_app_update_downloading_progress">Güncelleme indiriliyor (%%%1$d)…</string>
+    <string name="in_app_update_ready_title">Güncelleme Yüklemeye Hazır</string>
+    <string name="in_app_update_ready_desc">Güncellemeyi tamamlamak için uygulamayı yeniden başlatın.</string>
+    <string name="in_app_update_btn_restart">Yeniden Başlat</string>
+    <string name="in_app_update_btn_dismiss">Kapat</string>
+    <string name="in_app_update_installing">Güncelleme yükleniyor…</string>
 </resources>

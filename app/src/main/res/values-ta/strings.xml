@@ -3,4 +3,16 @@
     <string name="app_name">BreezeRide பைக் உதவியாளர்</string>
     <string name="short_description">பாதுகாப்பான, ஆரோக்கியமான மற்றும் சுற்றுச்சூழல் நட்பு சவாரிகளுக்கான பைக் உதவியாளர்.</string>
     <string name="full_description">சைக்கிள் ஓட்டுவதற்கான உங்களின் இறுதி ஆரோக்கியம், பாதுகாப்பு மற்றும் பயணத் துணையாக BreezeRide விளங்கும். நீங்கள் தினசரி பயணம் செய்தாலும், பயிற்சி செய்தாலும் அல்லது சவாரி செய்தாலும், BreezeRide மேம்பட்ட டெலிமெட்ரியை நடைமுறை உதவியுடன் ஒருங்கிணைக்கிறது.\n\nமுக்கிய அம்சங்கள்:\n- செயலில் உள்ள வேகம் &amp; HUD: நிகழ்நேர வேகம், டெலிமெட்ரி மற்றும் உகந்த வேக பயிற்சி.\n- பாதுகாப்பான SOS கண்டறிதல்: ஸ்மார்ட் விபத்து கண்காணிப்பு மற்றும் உடனடி அவசர எச்சரிக்கைகள்.\n- பைக் பராமரிப்பு கண்காணிப்பு: செயின், டயர்கள் போன்ற கூறுகளின் மைலேஜ் வரம்பு எச்சரிக்கைகள்.\n- சூழல் மற்றும் கார்பன் டிராக்கர்: கார்பன் சேமிப்பு மற்றும் எரிக்கப்பட்ட கலோரிகளைக் கண்காணிக்கவும்.\n- ஆஃப்லைன் வரைபடங்கள்: நெட்வொர்க் இல்லாதபோதும் சவாரி செய்ய வழிகளைப் பதிவிறக்கவும்.\n\nBreezeRide உடன் புத்திசாலித்தனமாகவும் பாதுகாப்பாகவும் சவாரி செய்யுங்கள்!</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">புதுப்பிப்பு கிடைக்கிறது</string>
+    <string name="in_app_update_available_desc">புதிய பதிப்பு Google Play-இல் தயாராக உள்ளது.</string>
+    <string name="in_app_update_btn_update">இப்போது புதுப்பி</string>
+    <string name="in_app_update_downloading">புதுப்பிப்பு பதிவிறக்கப்படுகிறது…</string>
+    <string name="in_app_update_downloading_progress">புதுப்பிப்பு பதிவிறக்கப்படுகிறது (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">புதுப்பிப்பு நிறுவத் தயாராக உள்ளது</string>
+    <string name="in_app_update_ready_desc">புதுப்பிப்பை முடிக்க செயலியை மறுதொடக்கம் செய்யவும்.</string>
+    <string name="in_app_update_btn_restart">மறுதொடக்கம்</string>
+    <string name="in_app_update_btn_dismiss">நிராகரி</string>
+    <string name="in_app_update_installing">புதுப்பிப்பு நிறுவப்படுகிறது…</string>
 </resources>

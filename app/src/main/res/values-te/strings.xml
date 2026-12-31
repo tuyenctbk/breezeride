@@ -3,4 +3,16 @@
     <string name="app_name">BreezeRide బైక్ అసిస్టెంట్</string>
     <string name="short_description">సురక్షితమైన, ఆరోగ్యకరమైన మరియు పర్యావరణ అనుకూల ప్రయాణాల కోసం స్మార్ట్ బైక్ అసిస్టెంట్.</string>
     <string name="full_description">సైక్లింగ్ చేయడానికి BreezeRide మీ అంతిమ ఆరోగ్య, భద్రత మరియు రోజువారీ ప్రయాణ తోడుడు. మీరు రోజూ ప్రయాణిస్తున్నా, శిక్షణ పొందుతున్నా లేదా విహారయాత్ర చేస్తున్నా, BreezeRide అధునాతన టెలిమెట్రీని ఆచరణాత్మక సహాయంతో అనుసంధానిస్తుంది.\n\nకీలక ఫీచర్లు:\n- యాక్టివ్ పేసింగ్ &amp; HUD: నిజ-సమయ వేగం, టెలిమెట్రీ మరియు సరైన పేస్ కోచింగ్.\n- సురక్షిత SOS గుర్తింపు: స్మార్ట్ ప్రమాద పర్యవేక్షణ మరియు తక్షణ అత్యవసర హెచ్చరికలు.\n- బైక్ నిర్వహణ ట్రాకింగ్: చైన్, టైర్లు వంటి భాగాల మైలేజ్ పరిమితి హెచ్చరికలు.\n- ఎకో &amp; కార్బన్ ట్రాకర్: కార్బన్ ఆదా మరియు కేలరీలను ట్రాక్ చేయండి.\n- ఆఫ్‌లైన్ మ్యాప్‌లు: నెట్‌వర్క్ లేకపోయినా ప్రయాణం కొనసాగించడానికి రూట్లను డౌన్‌లోడ్ చేయండి.\n\nBreezeRideతో మరింత తెలివిగా, సురક્ષితంగా ప్రయాణించండి!</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">అప్‌డేట్ అందుబాటులో ఉంది</string>
+    <string name="in_app_update_available_desc">Google Play లో కొత్త వెర్షన్ సిద్ధంగా ఉంది.</string>
+    <string name="in_app_update_btn_update">ఇప్పుడే అప్‌డేట్ చేయండి</string>
+    <string name="in_app_update_downloading">అప్‌డేట్ డౌన్‌లోడ్ అవుతోంది…</string>
+    <string name="in_app_update_downloading_progress">అప్‌డేట్ డౌన్‌లోడ్ అవుతోంది (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">అప్‌డేట్ ఇన్‌స్టాల్ చేయడానికి సిద్ధంగా ఉంది</string>
+    <string name="in_app_update_ready_desc">అప్‌డేట్‌ను పూర్తి చేయడానికి యాప్‌ను రీస్టార్ట్ చేయండి.</string>
+    <string name="in_app_update_btn_restart">రీస్టార్ట్ చేయండి</string>
+    <string name="in_app_update_btn_dismiss">మూసివేయి</string>
+    <string name="in_app_update_installing">అప్‌డేట్ ఇన్‌స్టాల్ అవుతోంది…</string>
 </resources>

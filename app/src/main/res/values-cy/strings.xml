@@ -3,4 +3,16 @@
     <string name="app_name">BreezeRide</string>
     <string name="short_description">Eich cynorthwyydd beic craff ar gyfer teithiau diogel, iach ac eco-gyfeillgar.</string>
     <string name="full_description">BreezeRide yw eich cydymaith iechyd, diogelwch a chymudo eithaf ar gyfer seiclo. P\'un a ydych chi\'n cymudo bob dydd, yn hyfforddi, neu\'n mwynhau llwybrau, mae BreezeRide yn cyfuno telemetreg uwch â chymorth ymarferol.\n\nPrif Nodweddion:\n- Cyflymder Actif &amp; HUD: Cyflymder amser real, telemetreg a hyfforddiant tempo.\n- Canfod SOS Diogel: Monitro damweiniau deallus a rhybuddion brys cyflym.\n- Tracio Cynnal a Chadw: Rhybuddion pan fydd cadwyn neu deiars yn mynd dros y terfyn milltiroedd.\n- Eco a Traciwr Carbon: Mesurwch eich arbedion CO2 a chalorïau sy\'n cael eu llosgi.\n- Mapiau All-lein: Dadlwythwch lwybrau a daliwch ati i fforio heb rwydwaith.\n\nBeiciwch yn ddoethach gyda BreezeRide!</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">Diweddariad ar gael</string>
+    <string name="in_app_update_available_desc">Mae fersiwn mwy newydd yn barod ar Google Play.</string>
+    <string name="in_app_update_btn_update">Diweddaru Nawr</string>
+    <string name="in_app_update_downloading">Yn lawrlwytho diweddariad…</string>
+    <string name="in_app_update_downloading_progress">Yn lawrlwytho diweddariad (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">Diweddariad yn barod i\'w osod</string>
+    <string name="in_app_update_ready_desc">Ailgychwynnwch yr ap i gwblhau\'r diweddariad.</string>
+    <string name="in_app_update_btn_restart">Ailgychwyn</string>
+    <string name="in_app_update_btn_dismiss">Cau</string>
+    <string name="in_app_update_installing">Yn gosod diweddariad…</string>
 </resources>

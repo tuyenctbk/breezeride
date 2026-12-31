@@ -3,4 +3,16 @@
     <string name="app_name">BreezeRide बाईक असिस्टंट</string>
     <string name="short_description">सुरक्षित, निरोगी आणि पर्यावरणपूरक प्रवासासाठी तुमचा स्मार्ट बाईक सहाय्यक.</string>
     <string name="full_description">BreezeRide हा सायकलिंगसाठी तुमचा अंतिम आरोग्य, सुरक्षितता आणि दैनंदिन प्रवास सोबती आहे. तुम्ही रोजचा प्रवास करत असाल, सराव करत असाल किंवा प्रवासाचा आनंद घेत असाल, BreezeRide प्रगत टेलिमेट्रीला व्यावहारिक मदतीसह जोडते.\n\nमुख्य वैशिष्ट्ये:\n- सक्रिय गती आणि HUD: रिअल-टाइम गती, टेलिमेट्री आणि सर्वोत्तम गती कोचिंग.\n- सुरक्षित SOS शोध: स्मार्ट अपघात निरीक्षण आणि त्वरित आपत्कालीन सूचना.\n- बाईक देखभाल ट्रॅकिंग: चेन, टायर इत्यादींच्या मायलेज मर्यादा चेतावणी.\n- इको आणि कार्बन ट्रॅकर: कार्बन बचत आणि बर्न झालेल्या कॅलरींचा मागोवा घ्या.\n- ऑफलाइन नकाशे: नेटवर्क नसतानाही प्रवास सुरू ठेवण्यासाठी मार्ग डाउनलोड करा.\n\nBreezeRide सह हुशारीने आणि सुरक्षितपणे प्रवास करा!</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">अपडेट उपलब्ध आहे</string>
+    <string name="in_app_update_available_desc">Google Play वर नवीन आवृत्ती तयार आहे.</string>
+    <string name="in_app_update_btn_update">आता अपडेट करा</string>
+    <string name="in_app_update_downloading">अपडेट डाउनलोड होत आहे…</string>
+    <string name="in_app_update_downloading_progress">अपडेट डाउनलोड होत आहे (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">अपडेट इन्स्टॉल करण्यासाठी तयार आहे</string>
+    <string name="in_app_update_ready_desc">अपडेट पूर्ण करण्यासाठी ॲप पुन्हा सुरू करा.</string>
+    <string name="in_app_update_btn_restart">रीस्टार्ट करा</string>
+    <string name="in_app_update_btn_dismiss">बंद करा</string>
+    <string name="in_app_update_installing">अपडेट इन्स्टॉल होत आहे…</string>
 </resources>

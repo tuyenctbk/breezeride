@@ -1,5 +1,9 @@
 package com.example
 
+import androidx.activity.result.contract.ActivityResultContracts
+import com.example.update.InAppUpdateController
+import com.example.update.InAppUpdateHost
+
 import android.os.Bundle
 import android.widget.Toast
 import androidx.activity.ComponentActivity
@@ -48,6 +52,14 @@ import com.example.ui.theme.TotalBlack
 import kotlinx.coroutines.launch
 
 class MainActivity : ComponentActivity() {
+    private lateinit var inAppUpdateController: InAppUpdateController
+
+    private val inAppUpdateLauncher = registerForActivityResult(
+        ActivityResultContracts.StartIntentSenderForResult()
+    ) { result ->
+        inAppUpdateController.handleActivityResult(result.resultCode)
+    }
+
 
     private lateinit var repository: ApexRepository
     private lateinit var telemetryManager: LocationTelemetryManager
@@ -59,6 +71,10 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        inAppUpdateController = InAppUpdateController(this).also {
+            it.attach(inAppUpdateLauncher)
+        }
+        inAppUpdateController.checkForUpdates(manual = false, autoLaunchFlow = true)
         enableEdgeToEdge()
 
         val db = ApexDatabase.getDatabase(applicationContext)
@@ -72,6 +88,8 @@ class MainActivity : ComponentActivity() {
         com.example.ui.theme.AppThemeManager.loadThemeMode(applicationContext)
 
         setContent {
+            InAppUpdateHost(controller = inAppUpdateController) {
+
             ApexTheme {
                 ApexApp(
                     repository = repository,
@@ -83,13 +101,31 @@ class MainActivity : ComponentActivity() {
                     adMobManager = adMobManager
                 )
             }
+        
+            }
         }
     }
 
     override fun onDestroy() {
+        if (::inAppUpdateController.isInitialized) inAppUpdateController.onDestroy()
         super.onDestroy()
         telemetryManager.unregisterSensors()
         crashDetector.unregisterSensors()
+    }
+
+    override fun onStart() {
+        super.onStart()
+        if (::inAppUpdateController.isInitialized) inAppUpdateController.onStart()
+    }
+
+    override fun onResume() {
+        super.onResume()
+        if (::inAppUpdateController.isInitialized) inAppUpdateController.resumeStalledUpdateIfNeeded()
+    }
+
+    override fun onStop() {
+        if (::inAppUpdateController.isInitialized) inAppUpdateController.onStop()
+        super.onStop()
     }
 }
 

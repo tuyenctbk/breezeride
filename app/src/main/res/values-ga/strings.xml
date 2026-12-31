@@ -3,4 +3,16 @@
     <string name="app_name">BreezeRide</string>
     <string name="short_description">Do chúntóir cliste rothaíochta le haghaidh turas sábháilte, sláintiúil agus éiceach.</string>
     <string name="full_description">Is é BreezeRide do thionlacan deiridh sláinte, sábháilteachta agus comaitéireachta don rothaíocht. Cibé an bhfuil tú ag comaitéireacht go laethúil, ag traenáil, nó ag iniúchadh conairí, comhtháthaíonn BreezeRide teiliméadracht chun cinn le cúnamh praiticiúil.\n\nPríomhghnéithe:\n- Luas Gníomhach &amp; HUD: Luas fíor-ama, teiliméadracht, agus oiliúint luas.\n- Brath SOS Sábháilte: Monatóireacht chliste ar thimpistí le foláirimh thapa éigeandála.\n- Rianú Cothabhála: Foláirimh nuair a théann slabhra nó boinn thar theorainneacha míleáiste.\n- Éiceach &amp; Rianaire Carbóin: Tomhas do choigilteas CO2 agus calraí dóite.\n- Léarscáileanna As Líne: Íoslódáil bealaí agus coinnigh ar aghaidh ag iniúchadh gan líonra.\n\nRothaigh níos cliste le BreezeRide!</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">Nuashonrú ar fáil</string>
+    <string name="in_app_update_available_desc">Tá leagan níos nuaí réidh ar Google Play.</string>
+    <string name="in_app_update_btn_update">Nuashonraigh Anois</string>
+    <string name="in_app_update_downloading">Nuashonrú á íoslódáil…</string>
+    <string name="in_app_update_downloading_progress">Nuashonrú á íoslódáil (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">Nuashonrú réidh le suiteáil</string>
+    <string name="in_app_update_ready_desc">Atosaigh an aip chun an nuashonrú a chríochnú.</string>
+    <string name="in_app_update_btn_restart">Atosaigh</string>
+    <string name="in_app_update_btn_dismiss">Dún</string>
+    <string name="in_app_update_installing">Nuashonrú á shuiteáil…</string>
 </resources>

@@ -3,4 +3,16 @@
     <string name="app_name">BreezeRide</string>
     <string name="short_description">თქვენი ჭკვიანი ველო ასისტენტი უსაფრთხო, ჯანსაღი და ეკო მოგზაურობისთვის.</string>
     <string name="full_description">BreezeRide არის თქვენი ჯანმრთელობის, უსაფრთხოებისა და ველოსიპედით მგზავრობის საუკეთესო პარტნიორი. მიუხედავად იმისა, ყოველდღიურად მგზავრობთ, ვარჯიშობთ თუ უბრალოდ სეირნობთ, BreezeRide აერთიანებს მოწინავე ტელემეტრიას პრაქტიკულ დახმარებასთან.\n\nძირითადი მახასიათებლები:\n- აქტიური ტემპი და HUD: რეალურ დროში სიჩქარე, ტელემეტრია და ტემპის ქოუჩინგი.\n- უსაფრთხო SOS გამოვლენა: ავარიების ჭკვიანი მონიტორინგი და სწრაფი განგაში საგანგებო კონტაქტებისთვის.\n- ტექნიკური მომსახურების თვალყურის დევნება: გაფრთხილებები, როდესაც ისეთი ნაწილები, როგორიცაა ჯაჭვი ან საბურავები, აჭარბებს გარბენის ლიმიტს.\n- ეკო და ნახშირბადის ტრეკერი: გაზომეთ CO2-ის დაზოგვა და დაწვული კალორიები.\n- ოფლაინ რუკები: ჩამოტვირთეთ მარშრუტები და განაგრძეთ ძიება ქსელის გარეშე.\n\nიმგზავრეთ უფრო ჭკვიანურად BreezeRide-თან ერთად!</string>
+
+    <!-- Google Play In-App Updates -->
+    <string name="in_app_update_available_title">ხელმისაწვდომია განახლება</string>
+    <string name="in_app_update_available_desc">ახალი ვერსია მზადაა Google Play-ზე.</string>
+    <string name="in_app_update_btn_update">ახლავე განახლება</string>
+    <string name="in_app_update_downloading">მიმდინარეობს განახლების ჩამოტვირთვა…</string>
+    <string name="in_app_update_downloading_progress">მიმდინარეობს განახლების ჩამოტვირთვა (%1$d%%)…</string>
+    <string name="in_app_update_ready_title">განახლება მზადაა დასაყენებლად</string>
+    <string name="in_app_update_ready_desc">განახლების დასასრულებლად გადატვირთეთ აპი.</string>
+    <string name="in_app_update_btn_restart">გადატვირთვა</string>
+    <string name="in_app_update_btn_dismiss">დახურვა</string>
+    <string name="in_app_update_installing">მიმდინარეობს განახლების დაყენება…</string>
 </resources>
