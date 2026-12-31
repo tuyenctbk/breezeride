@@ -28,4 +28,21 @@
     <string name="in_app_share_banner_desc">Helpwch eraill i ddarganfod yr ap hwn ar Google Play.</string>
     <string name="in_app_share_banner_btn_share">Rhannu</string>
     <string name="in_app_share_banner_btn_not_now">Ddim nawr</string>
+
+    <!-- Google Play Billing Tip Jar -->
+    <string name="tip_jar_title">Jar Awgrymiadau</string>
+    <string name="tip_jar_header">Cadwch %1$s yn Rhad ac am Ddim a Heb Hysbysebion</string>
+    <string name="tip_jar_subtitle">Mae\'r ap hwn yn hollol rhad ac am ddim a heb hysbysebion. Mae tipiau yn 100%% dewisol, wedi\'u prosesu\'n ddiogel drwy Google Play, ac nid ydynt yn datgloi nodweddion ychwanegol.</string>
+    <string name="tip_jar_tier_small_title">Tip Coffi</string>
+    <string name="tip_jar_tier_small_desc">Diolch cyflym</string>
+    <string name="tip_jar_tier_medium_title">Tip Cinio</string>
+    <string name="tip_jar_tier_medium_desc">Yn cadw diweddariadau i ddod</string>
+    <string name="tip_jar_tier_large_title">Tip Cefnogwr</string>
+    <string name="tip_jar_tier_large_desc">Yn cefnogi nodweddion newydd heb hysbysebion</string>
+    <string name="tip_jar_btn_tip">Gadael Tip</string>
+    <string name="tip_jar_btn_not_now">Ddim nawr</string>
+    <string name="tip_jar_btn_dont_ask">Peidiwch â gofyn eto</string>
+    <string name="tip_jar_thank_you_title">Diolch!</string>
+    <string name="tip_jar_thank_you_desc">Mae eich cefnogaeth yn helpu i gadw %1$s yn rhad ac am ddim a heb hysbysebion.</string>
+    <string name="tip_jar_error_unavailable">Nid yw Google Play Billing ar gael ar hyn o bryd. Rhowch gynnig arall arni yn nes ymlaen.</string>
 </resources>
